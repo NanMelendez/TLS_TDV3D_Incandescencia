@@ -28,8 +28,8 @@ TagManager:
   - Wall
   - Player
   - Mirror
-  - 
-  - 
+  - RoomBounds
+  - Furniture
   - 
   - 
   - 
