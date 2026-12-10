@@ -139,6 +139,6 @@ Material:
     - _LightColor: {r: 1, g: 0.9022348, b: 0, a: 1}
     - _SpecColor: {r: 0.19999996, g: 0.19999996, b: 0.19999996, a: 1}
     - _SpotDir: {r: -0, g: -0, b: -1, a: 0}
-    - _SpotPos: {r: 0, g: 2.365, b: 18.1, a: 0}
+    - _SpotPos: {r: 0, g: 1.555, b: 18.1, a: 0}
   m_BuildTextureStacks: []
   m_AllowLocking: 1
