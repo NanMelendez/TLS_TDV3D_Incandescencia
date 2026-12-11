@@ -137,6 +137,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 6473579194658110017}
+  - component: {fileID: 3626700786008347655}
   m_Layer: 0
   m_Name: Engranaje
   m_TagString: Untagged
@@ -160,3 +161,17 @@ Transform:
   - {fileID: 2669599334299886785}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &3626700786008347655
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7437627714323578384}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 73be04687ac31054dbd918d6f271914f, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::HighLight
+  colorLight: {r: 1, g: 1, b: 1, a: 1}
+  velocidad: 3

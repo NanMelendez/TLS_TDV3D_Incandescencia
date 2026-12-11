@@ -43,7 +43,13 @@ public class PlayerAim : MonoBehaviour
 			Debug.DrawLine(camTransform.position, lastHit.point, Color.green);
 			hasHitSomething = true;
 
-			if (lastHit.collider.TryGetComponent(out IInteractable interactable))
+			//Mau
+            HighLight highLight = lastHit.collider.GetComponentInParent<HighLight>();
+            if (highLight)
+                highLight.TurnOnLight();
+			//
+
+            if (lastHit.collider.TryGetComponent(out IInteractable interactable))
 				currentInteractable = interactable;
 			else
 				currentInteractable = null;
